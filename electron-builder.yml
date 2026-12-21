@@ -1,0 +1,35 @@
+appId: com.hukumdar.strategy
+productName: Hukumdar
+copyright: Copyright © 2025 Hukumdar
+directories:
+  buildResources: electron/assets
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  icon: electron/assets/icon.ico
+  artifactName: ${productName}-${version}-${arch}-${target}.${ext}
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Hükümdar
+  installerLanguages:
+    - tr_TR
+    - en_US
+  language: "1055"
+portable:
+  artifactName: Hukumdar-Tasinabilir-${version}.exe

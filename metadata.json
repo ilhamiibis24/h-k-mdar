@@ -1,0 +1,6 @@
+{
+  "name": "Hükümdar — Dünya Haritası Strateji Oyunu",
+  "description": "Gerçek dünya haritası üzerinde şehir geliştirme, ordu kurma, diplomasi, vergilendirme ve fetih içeren masaüstü strateji oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
